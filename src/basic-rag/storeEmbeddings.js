@@ -1,7 +1,7 @@
 import { QdrantClient } from "@qdrant/js-client-rest";
 import "dotenv/config";
 
-import { VECTOR_DIMENSION } from "./config";
+import { VECTOR_DIMENSION } from "./config.js";
 
 import { randomUUID } from "node:crypto";
 

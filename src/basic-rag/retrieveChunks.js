@@ -10,7 +10,7 @@ export async function retrieveChunks(embedding) {
   const results = await qdrant.query("people", {
     query: embedding,
     with_payload: true,
-    limit: 3, // top 3 relevant results
+    limit: 7, // top 3 relevant results
   });
 
   return results.points;

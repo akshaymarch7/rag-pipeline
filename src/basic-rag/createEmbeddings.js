@@ -10,7 +10,7 @@ export async function createEmbeddings(chunks) {
   const embeddings = await openai.embeddings.create({
     model: EMBEDDING_MODEL_NAME,
     input: chunks,
-    dimension: VECTOR_DIMENSION,
+    dimensions: VECTOR_DIMENSION,
     encoding_format: "float",
   });
 
